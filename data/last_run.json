@@ -1,7 +1,7 @@
 {
- "started_at": "2026-12-20T05:12:58+00:00",
- "finished_at": "2026-12-20T05:18:34+00:00",
- "elapsed_sec": 336.48609714099985,
+ "started_at": "2026-12-20T12:30:27+00:00",
+ "finished_at": "2026-12-20T12:36:17+00:00",
+ "elapsed_sec": 349.56934538999985,
  "sources": [
   {
    "name": "local-extra",
@@ -13,23 +13,23 @@
   {
    "name": "bestfan-cctv",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8",
-   "fetched": 33827,
-   "parsed": 165,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "bestfan-province",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_province.m3u8",
-   "fetched": 56309,
-   "parsed": 267,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "bestfan-all",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
-   "fetched": 92037,
-   "parsed": 440,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "bestfan-all-direct",
@@ -41,23 +41,23 @@
   {
    "name": "vbskycn-ipv4",
    "url": "https://live.zbds.top/tv/iptv4.m3u",
-   "fetched": 64527,
-   "parsed": 330,
+   "fetched": 64252,
+   "parsed": 327,
    "error": ""
   },
   {
    "name": "vbskycn-ipv4-gh",
    "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-   "fetched": 64527,
-   "parsed": 330,
+   "fetched": 64252,
+   "parsed": 327,
    "error": ""
   },
   {
    "name": "chinaiptv-cntv",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8",
-   "fetched": 76279,
-   "parsed": 405,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "iptv-org-sports",
@@ -111,9 +111,9 @@
   {
    "name": "suxuang-iptv-gh",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
-   "fetched": 230911,
-   "parsed": 1226,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "gh:iptv-web-player",
@@ -132,15 +132,15 @@
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/playlist.m3u",
-   "fetched": 47777,
-   "parsed": 256,
+   "fetched": 46471,
+   "parsed": 250,
    "error": ""
   },
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/direct.m3u",
-   "fetched": 47777,
-   "parsed": 256,
+   "fetched": 46471,
+   "parsed": 250,
    "error": ""
   },
   {
@@ -153,8 +153,8 @@
   {
    "name": "gh:iptv-api",
    "url": "https://raw.githubusercontent.com/fingersc/iptv-api/master/output/user_result.m3u",
-   "fetched": 67648,
-   "parsed": 336,
+   "fetched": 65046,
+   "parsed": 324,
    "error": ""
   },
   {
@@ -181,7 +181,7 @@
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/cntv.m3u",
-   "fetched": 3049,
+   "fetched": 3046,
    "parsed": 20,
    "error": ""
   },
@@ -216,8 +216,8 @@
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/yanghanhanyingshi/iptv/main/live.m3u",
-   "fetched": 112623,
-   "parsed": 1099,
+   "fetched": 112568,
+   "parsed": 1101,
    "error": ""
   },
   {
@@ -237,26 +237,26 @@
   {
    "name": "gh:iptv-m3u-bot",
    "url": "https://raw.githubusercontent.com/ashik4u/iptv-m3u-bot/main/output/all.m3u",
-   "fetched": 37290,
-   "parsed": 134,
+   "fetched": 31741,
+   "parsed": 118,
    "error": ""
   }
  ],
- "total_parsed": 14673,
- "after_filter": 5226,
- "after_dedup": 3081,
- "probed": 3052,
- "skipped_blacklist": 1810,
- "alive": 812,
- "dead": 430,
- "channels": 127,
- "published_channels": 127,
- "published_streams": 269,
+ "total_parsed": 12126,
+ "after_filter": 3846,
+ "after_dedup": 3014,
+ "probed": 2985,
+ "skipped_blacklist": 1681,
+ "alive": 734,
+ "dead": 570,
+ "channels": 119,
+ "published_channels": 119,
+ "published_streams": 258,
  "kind_breakdown": {
-  "hls": 788,
-  "mp4": 20,
-  "ts": 2,
-  "flv": 2
+  "hls": 710,
+  "mp4": 21,
+  "flv": 2,
+  "ts": 1
  },
- "alive_rate": 26.61
+ "alive_rate": 24.59
 }
