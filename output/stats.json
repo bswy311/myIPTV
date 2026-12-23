@@ -1,7 +1,7 @@
 {
- "started_at": "2026-12-22T23:14:21+00:00",
- "finished_at": "2026-12-22T23:20:36+00:00",
- "elapsed_sec": 375.081134637,
+ "started_at": "2026-12-23T06:10:31+00:00",
+ "finished_at": "2026-12-23T06:14:42+00:00",
+ "elapsed_sec": 250.701914215,
  "sources": [
   {
    "name": "local-extra",
@@ -13,23 +13,23 @@
   {
    "name": "bestfan-cctv",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8",
-   "fetched": 18685,
-   "parsed": 93,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "bestfan-province",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_province.m3u8",
-   "fetched": 38814,
-   "parsed": 182,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "bestfan-all",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
-   "fetched": 58500,
-   "parsed": 279,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "bestfan-all-direct",
@@ -41,29 +41,29 @@
   {
    "name": "vbskycn-ipv4",
    "url": "https://live.zbds.top/tv/iptv4.m3u",
-   "fetched": 63847,
-   "parsed": 325,
+   "fetched": 62941,
+   "parsed": 321,
    "error": ""
   },
   {
    "name": "vbskycn-ipv4-gh",
    "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-   "fetched": 63847,
-   "parsed": 325,
+   "fetched": 62941,
+   "parsed": 321,
    "error": ""
   },
   {
    "name": "chinaiptv-cntv",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8",
-   "fetched": 76279,
-   "parsed": 405,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "iptv-org-sports",
    "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
-   "fetched": 136332,
-   "parsed": 558,
+   "fetched": 133763,
+   "parsed": 549,
    "error": ""
   },
   {
@@ -76,29 +76,29 @@
   {
    "name": "iptv-org-hk",
    "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
-   "fetched": 3773,
+   "fetched": 3785,
    "parsed": 18,
    "error": ""
   },
   {
    "name": "iptv-org-tw",
    "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
-   "fetched": 5843,
+   "fetched": 5870,
    "parsed": 32,
    "error": ""
   },
   {
    "name": "iptv-org-zho",
    "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
-   "fetched": 49654,
+   "fetched": 49719,
    "parsed": 239,
    "error": ""
   },
   {
    "name": "iptv-org-news",
    "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
-   "fetched": 255937,
-   "parsed": 1092,
+   "fetched": 256073,
+   "parsed": 1090,
    "error": ""
   },
   {
@@ -111,9 +111,9 @@
   {
    "name": "suxuang-iptv-gh",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
-   "fetched": 230911,
-   "parsed": 1226,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "ReadTimeout: "
   },
   {
    "name": "gh:iptv-web-player",
@@ -132,36 +132,36 @@
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/playlist.m3u",
-   "fetched": 45855,
-   "parsed": 253,
+   "fetched": 45569,
+   "parsed": 251,
    "error": ""
   },
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/direct.m3u",
-   "fetched": 45855,
-   "parsed": 253,
+   "fetched": 45569,
+   "parsed": 251,
    "error": ""
   },
   {
    "name": "gh:iptv-bridge",
    "url": "https://raw.githubusercontent.com/Mimosass/iptv-bridge/main/dist/live.m3u",
-   "fetched": 102346,
-   "parsed": 656,
+   "fetched": 102066,
+   "parsed": 654,
    "error": ""
   },
   {
    "name": "gh:iptv-api",
    "url": "https://raw.githubusercontent.com/fingersc/iptv-api/master/output/user_result.m3u",
-   "fetched": 66504,
-   "parsed": 332,
+   "fetched": 65995,
+   "parsed": 321,
    "error": ""
   },
   {
    "name": "gh:iptv-api",
    "url": "https://raw.githubusercontent.com/fingersc/iptv-api/master/output/ipv6/result.m3u",
-   "fetched": 57517,
-   "parsed": 249,
+   "fetched": 58342,
+   "parsed": 254,
    "error": ""
   },
   {
@@ -181,22 +181,22 @@
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/cntv.m3u",
-   "fetched": 2512,
+   "fetched": 2509,
    "parsed": 20,
    "error": ""
   },
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/kodi.m3u8",
-   "fetched": 133416,
-   "parsed": 305,
+   "fetched": 171774,
+   "parsed": 362,
    "error": ""
   },
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8",
-   "fetched": 125426,
-   "parsed": 305,
+   "fetched": 160824,
+   "parsed": 362,
    "error": ""
   },
   {
@@ -216,8 +216,8 @@
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/yanghanhanyingshi/iptv/main/live.m3u",
-   "fetched": 113329,
-   "parsed": 1133,
+   "fetched": 112545,
+   "parsed": 1122,
    "error": ""
   },
   {
@@ -237,26 +237,26 @@
   {
    "name": "gh:iptv-m3u-bot",
    "url": "https://raw.githubusercontent.com/ashik4u/iptv-m3u-bot/main/output/all.m3u",
-   "fetched": 30380,
-   "parsed": 117,
+   "fetched": 44037,
+   "parsed": 151,
    "error": ""
   }
  ],
- "total_parsed": 13753,
- "after_filter": 4725,
- "after_dedup": 2949,
- "probed": 2920,
- "skipped_blacklist": 1837,
- "alive": 531,
- "dead": 552,
- "channels": 113,
- "published_channels": 113,
- "published_streams": 249,
+ "total_parsed": 11674,
+ "after_filter": 3779,
+ "after_dedup": 2951,
+ "probed": 2922,
+ "skipped_blacklist": 1821,
+ "alive": 753,
+ "dead": 348,
+ "channels": 125,
+ "published_channels": 125,
+ "published_streams": 263,
  "kind_breakdown": {
-  "hls": 506,
-  "mp4": 22,
+  "hls": 730,
+  "mp4": 20,
   "flv": 2,
   "ts": 1
  },
- "alive_rate": 18.18
+ "alive_rate": 25.77
 }
