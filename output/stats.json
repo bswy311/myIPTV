@@ -1,7 +1,7 @@
 {
- "started_at": "2026-12-26T06:05:56+00:00",
- "finished_at": "2026-12-26T06:09:55+00:00",
- "elapsed_sec": 238.82134050399986,
+ "started_at": "2026-12-26T13:19:54+00:00",
+ "finished_at": "2026-12-26T13:23:44+00:00",
+ "elapsed_sec": 230.0605351590002,
  "sources": [
   {
    "name": "local-extra",
@@ -13,9 +13,9 @@
   {
    "name": "bestfan-cctv",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8",
-   "fetched": 31759,
-   "parsed": 153,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "HTTPStatusError: Client error '429 TOO MANY REQUESTS' for url 'https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8'\nFor more information check: https://develo"
   },
   {
    "name": "bestfan-province",
@@ -27,9 +27,9 @@
   {
    "name": "bestfan-all",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
-   "fetched": 86645,
-   "parsed": 411,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "HTTPStatusError: Client error '429 TOO MANY REQUESTS' for url 'https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8'\nFor more information check: https://develop"
   },
   {
    "name": "bestfan-all-direct",
@@ -41,15 +41,15 @@
   {
    "name": "vbskycn-ipv4",
    "url": "https://live.zbds.top/tv/iptv4.m3u",
-   "fetched": 58551,
-   "parsed": 303,
+   "fetched": 56587,
+   "parsed": 293,
    "error": ""
   },
   {
    "name": "vbskycn-ipv4-gh",
    "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-   "fetched": 58551,
-   "parsed": 303,
+   "fetched": 56587,
+   "parsed": 293,
    "error": ""
   },
   {
@@ -132,15 +132,15 @@
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/playlist.m3u",
-   "fetched": 46726,
-   "parsed": 252,
+   "fetched": 45482,
+   "parsed": 248,
    "error": ""
   },
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/direct.m3u",
-   "fetched": 46726,
-   "parsed": 252,
+   "fetched": 45482,
+   "parsed": 248,
    "error": ""
   },
   {
@@ -153,8 +153,8 @@
   {
    "name": "gh:iptv-api",
    "url": "https://raw.githubusercontent.com/fingersc/iptv-api/master/output/user_result.m3u",
-   "fetched": 67864,
-   "parsed": 336,
+   "fetched": 66900,
+   "parsed": 326,
    "error": ""
   },
   {
@@ -216,8 +216,8 @@
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/yanghanhanyingshi/iptv/main/live.m3u",
-   "fetched": 110198,
-   "parsed": 1103,
+   "fetched": 81187,
+   "parsed": 912,
    "error": ""
   },
   {
@@ -230,33 +230,33 @@
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/IvanStoilov2/iptv/main/bg.m3u",
-   "fetched": 18691,
+   "fetched": 17699,
    "parsed": 72,
    "error": ""
   },
   {
    "name": "gh:iptv-m3u-bot",
    "url": "https://raw.githubusercontent.com/ashik4u/iptv-m3u-bot/main/output/all.m3u",
-   "fetched": 30548,
-   "parsed": 115,
+   "fetched": 28461,
+   "parsed": 109,
    "error": ""
   }
  ],
- "total_parsed": 14172,
- "after_filter": 5136,
- "after_dedup": 3038,
- "probed": 3009,
- "skipped_blacklist": 1839,
- "alive": 750,
- "dead": 420,
+ "total_parsed": 13373,
+ "after_filter": 4373,
+ "after_dedup": 2839,
+ "probed": 2810,
+ "skipped_blacklist": 1726,
+ "alive": 673,
+ "dead": 411,
  "channels": 124,
  "published_channels": 124,
- "published_streams": 260,
+ "published_streams": 261,
  "kind_breakdown": {
-  "hls": 731,
+  "hls": 654,
   "mp4": 15,
   "ts": 2,
   "flv": 2
  },
- "alive_rate": 24.93
+ "alive_rate": 23.95
 }
