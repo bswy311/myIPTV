@@ -1,7 +1,7 @@
 {
- "started_at": "2026-12-28T22:36:25+00:00",
- "finished_at": "2026-12-28T22:41:03+00:00",
- "elapsed_sec": 277.8097501269999,
+ "started_at": "2026-12-29T07:18:10+00:00",
+ "finished_at": "2026-12-29T07:23:05+00:00",
+ "elapsed_sec": 294.79951740399997,
  "sources": [
   {
    "name": "local-extra",
@@ -41,15 +41,15 @@
   {
    "name": "vbskycn-ipv4",
    "url": "https://live.zbds.top/tv/iptv4.m3u",
-   "fetched": 62852,
-   "parsed": 329,
+   "fetched": 58152,
+   "parsed": 301,
    "error": ""
   },
   {
    "name": "vbskycn-ipv4-gh",
    "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-   "fetched": 62852,
-   "parsed": 329,
+   "fetched": 58152,
+   "parsed": 301,
    "error": ""
   },
   {
@@ -62,14 +62,14 @@
   {
    "name": "iptv-org-sports",
    "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
-   "fetched": 110001,
-   "parsed": 451,
+   "fetched": 111169,
+   "parsed": 457,
    "error": ""
   },
   {
    "name": "iptv-org-cn",
    "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
-   "fetched": 34392,
+   "fetched": 34390,
    "parsed": 165,
    "error": ""
   },
@@ -90,15 +90,15 @@
   {
    "name": "iptv-org-zho",
    "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
-   "fetched": 52032,
+   "fetched": 52030,
    "parsed": 251,
    "error": ""
   },
   {
    "name": "iptv-org-news",
    "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
-   "fetched": 252178,
-   "parsed": 1062,
+   "fetched": 252415,
+   "parsed": 1064,
    "error": ""
   },
   {
@@ -132,15 +132,15 @@
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/playlist.m3u",
-   "fetched": 52634,
-   "parsed": 287,
+   "fetched": 48059,
+   "parsed": 260,
    "error": ""
   },
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/direct.m3u",
-   "fetched": 52634,
-   "parsed": 287,
+   "fetched": 48059,
+   "parsed": 260,
    "error": ""
   },
   {
@@ -153,15 +153,15 @@
   {
    "name": "gh:iptv-api",
    "url": "https://raw.githubusercontent.com/fingersc/iptv-api/master/output/user_result.m3u",
-   "fetched": 66362,
-   "parsed": 324,
+   "fetched": 66979,
+   "parsed": 319,
    "error": ""
   },
   {
    "name": "gh:iptv-api",
    "url": "https://raw.githubusercontent.com/fingersc/iptv-api/master/output/ipv6/result.m3u",
-   "fetched": 59497,
-   "parsed": 260,
+   "fetched": 58933,
+   "parsed": 256,
    "error": ""
   },
   {
@@ -188,15 +188,15 @@
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/kodi.m3u8",
-   "fetched": 119649,
-   "parsed": 278,
+   "fetched": 179132,
+   "parsed": 367,
    "error": ""
   },
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8",
-   "fetched": 113168,
-   "parsed": 278,
+   "fetched": 167357,
+   "parsed": 367,
    "error": ""
   },
   {
@@ -216,15 +216,15 @@
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/yanghanhanyingshi/iptv/main/live.m3u",
-   "fetched": 94145,
-   "parsed": 1023,
+   "fetched": 96327,
+   "parsed": 1051,
    "error": ""
   },
   {
    "name": "gh:IPTV-M3U-TOOL",
    "url": "https://raw.githubusercontent.com/DarkSeaWhiteMoon/IPTV-M3U-TOOL/main/output/mytv.m3u",
-   "fetched": 13335,
-   "parsed": 70,
+   "fetched": 12148,
+   "parsed": 64,
    "error": ""
   },
   {
@@ -237,26 +237,26 @@
   {
    "name": "gh:iptv-m3u-bot",
    "url": "https://raw.githubusercontent.com/ashik4u/iptv-m3u-bot/main/output/all.m3u",
-   "fetched": 28391,
-   "parsed": 109,
+   "fetched": 37629,
+   "parsed": 135,
    "error": ""
   }
  ],
- "total_parsed": 14042,
- "after_filter": 5167,
- "after_dedup": 2869,
- "probed": 2840,
- "skipped_blacklist": 671,
- "alive": 689,
- "dead": 1480,
- "channels": 125,
- "published_channels": 125,
- "published_streams": 261,
+ "total_parsed": 14157,
+ "after_filter": 5179,
+ "after_dedup": 2934,
+ "probed": 2905,
+ "skipped_blacklist": 1783,
+ "alive": 720,
+ "dead": 402,
+ "channels": 131,
+ "published_channels": 131,
+ "published_streams": 266,
  "kind_breakdown": {
-  "hls": 683,
-  "ts": 2,
-  "mp4": 2,
-  "flv": 2
+  "hls": 712,
+  "mp4": 5,
+  "flv": 2,
+  "ts": 1
  },
- "alive_rate": 24.26
+ "alive_rate": 24.78
 }
