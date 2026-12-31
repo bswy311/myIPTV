@@ -1,7 +1,7 @@
 {
- "started_at": "2026-12-30T19:39:41+00:00",
- "finished_at": "2026-12-30T19:47:20+00:00",
- "elapsed_sec": 459.47969366099994,
+ "started_at": "2026-12-31T06:38:47+00:00",
+ "finished_at": "2026-12-31T06:48:14+00:00",
+ "elapsed_sec": 567.69041658,
  "sources": [
   {
    "name": "local-extra",
@@ -13,57 +13,57 @@
   {
    "name": "bestfan-cctv",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv.m3u8",
-   "fetched": 28884,
-   "parsed": 141,
+   "fetched": 28909,
+   "parsed": 142,
    "error": ""
   },
   {
    "name": "bestfan-province",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_province.m3u8",
-   "fetched": 49355,
-   "parsed": 231,
+   "fetched": 54335,
+   "parsed": 254,
    "error": ""
   },
   {
    "name": "bestfan-all",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
-   "fetched": 79701,
-   "parsed": 378,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "HTTPStatusError: Client error '429 TOO MANY REQUESTS' for url 'https://ghproxy.net/https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8'\nFor more information check: https://develop"
   },
   {
    "name": "bestfan-all-direct",
    "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
-   "fetched": 79701,
-   "parsed": 378,
+   "fetched": 85385,
+   "parsed": 405,
    "error": ""
   },
   {
    "name": "vbskycn-ipv4",
    "url": "https://live.zbds.top/tv/iptv4.m3u",
-   "fetched": 58021,
-   "parsed": 301,
+   "fetched": 60072,
+   "parsed": 310,
    "error": ""
   },
   {
    "name": "vbskycn-ipv4-gh",
    "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-   "fetched": 58021,
-   "parsed": 301,
+   "fetched": 60072,
+   "parsed": 310,
    "error": ""
   },
   {
    "name": "chinaiptv-cntv",
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8",
-   "fetched": 76279,
-   "parsed": 405,
-   "error": ""
+   "fetched": 0,
+   "parsed": 0,
+   "error": "HTTPStatusError: Client error '429 TOO MANY REQUESTS' for url 'https://ghproxy.net/https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8'\nFor more information check: https://deve"
   },
   {
    "name": "iptv-org-sports",
    "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
-   "fetched": 113051,
-   "parsed": 466,
+   "fetched": 113404,
+   "parsed": 467,
    "error": ""
   },
   {
@@ -83,8 +83,8 @@
   {
    "name": "iptv-org-tw",
    "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
-   "fetched": 6465,
-   "parsed": 36,
+   "fetched": 7095,
+   "parsed": 37,
    "error": ""
   },
   {
@@ -97,8 +97,8 @@
   {
    "name": "iptv-org-news",
    "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
-   "fetched": 254435,
-   "parsed": 1075,
+   "fetched": 253585,
+   "parsed": 1073,
    "error": ""
   },
   {
@@ -132,36 +132,36 @@
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/playlist.m3u",
-   "fetched": 47511,
-   "parsed": 257,
+   "fetched": 48152,
+   "parsed": 261,
    "error": ""
   },
   {
    "name": "gh:Xixi-iptv",
    "url": "https://raw.githubusercontent.com/leoxw/Xixi-iptv/main/direct.m3u",
-   "fetched": 47511,
-   "parsed": 257,
+   "fetched": 48152,
+   "parsed": 261,
    "error": ""
   },
   {
    "name": "gh:iptv-bridge",
    "url": "https://raw.githubusercontent.com/Mimosass/iptv-bridge/main/dist/live.m3u",
-   "fetched": 105263,
-   "parsed": 678,
+   "fetched": 105833,
+   "parsed": 679,
    "error": ""
   },
   {
    "name": "gh:iptv-api",
    "url": "https://raw.githubusercontent.com/fingersc/iptv-api/master/output/user_result.m3u",
-   "fetched": 64204,
-   "parsed": 307,
+   "fetched": 64898,
+   "parsed": 320,
    "error": ""
   },
   {
    "name": "gh:iptv-api",
    "url": "https://raw.githubusercontent.com/fingersc/iptv-api/master/output/ipv6/result.m3u",
-   "fetched": 59521,
-   "parsed": 261,
+   "fetched": 59883,
+   "parsed": 262,
    "error": ""
   },
   {
@@ -188,15 +188,15 @@
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/kodi.m3u8",
-   "fetched": 186304,
-   "parsed": 385,
+   "fetched": 159327,
+   "parsed": 341,
    "error": ""
   },
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8",
-   "fetched": 173760,
-   "parsed": 385,
+   "fetched": 149517,
+   "parsed": 341,
    "error": ""
   },
   {
@@ -216,47 +216,47 @@
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/yanghanhanyingshi/iptv/main/live.m3u",
-   "fetched": 204498,
-   "parsed": 2232,
+   "fetched": 205647,
+   "parsed": 2248,
    "error": ""
   },
   {
    "name": "gh:IPTV-M3U-TOOL",
    "url": "https://raw.githubusercontent.com/DarkSeaWhiteMoon/IPTV-M3U-TOOL/main/output/mytv.m3u",
-   "fetched": 13997,
-   "parsed": 72,
+   "fetched": 12676,
+   "parsed": 67,
    "error": ""
   },
   {
    "name": "gh:iptv",
    "url": "https://raw.githubusercontent.com/IvanStoilov2/iptv/main/bg.m3u",
-   "fetched": 17699,
+   "fetched": 17700,
    "parsed": 72,
    "error": ""
   },
   {
    "name": "gh:iptv-m3u-bot",
    "url": "https://raw.githubusercontent.com/ashik4u/iptv-m3u-bot/main/output/all.m3u",
-   "fetched": 28610,
-   "parsed": 109,
+   "fetched": 32905,
+   "parsed": 121,
    "error": ""
   }
  ],
- "total_parsed": 15191,
- "after_filter": 6075,
- "after_dedup": 3871,
- "probed": 3842,
- "skipped_blacklist": 1754,
- "alive": 962,
- "dead": 1126,
- "channels": 125,
- "published_channels": 125,
- "published_streams": 261,
+ "total_parsed": 14435,
+ "after_filter": 5779,
+ "after_dedup": 3915,
+ "probed": 3886,
+ "skipped_blacklist": 1902,
+ "alive": 871,
+ "dead": 1113,
+ "channels": 130,
+ "published_channels": 130,
+ "published_streams": 265,
  "kind_breakdown": {
-  "hls": 943,
+  "hls": 853,
   "mp4": 15,
   "flv": 2,
-  "ts": 2
+  "ts": 1
  },
- "alive_rate": 25.04
+ "alive_rate": 22.41
 }
